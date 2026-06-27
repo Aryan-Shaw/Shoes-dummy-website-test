@@ -23,7 +23,7 @@ gsap.to(".cards",{
         start:"top 85%",end:"bottom 55%",
         scrub:0.4,
         toggleActions:"restart none none none",
-        markers:true
+        markers:false
     }
 });
 
