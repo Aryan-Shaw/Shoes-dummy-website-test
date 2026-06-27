@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    border: 0;
+    scroll-behavior: smooth;
+}
+@keyframes cursor{
+    50% { border-color: transparent;}
+}
+.main{
+    padding-right: 10px;
+    border-right: 3px solid rgb(255, 255, 255);
+    animation: cursor .4s step-end infinite alternate;
+}
+.header {
+    background-color: rgba(92, 89, 89, 0.123);
+    backdrop-filter: blur(10px);
+    /*-webkit-backdrop-filter: blur(10px); /* For Safari support */
+    color: #ffffff;
+    height: 10vh;
+    width: 100vw;
+    position: fixed; /* Keeps it at the top while scrolling */
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    z-index: 100;
+}
+.header a{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-size:large;
+}
+[id="1"],[id="2"], [id="3"], [id="4"], [id="5"] { 
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*home*/
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 5vh;
+    font-size: 5vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4),
+     rgba(0, 0, 0, 0.4)),url(assests/herosection.webp);
+    background-size: cover;
+    color: white;
+}
+
+/*Items*/
+[id="2"] {
+    height: auto; 
+    min-height: 100vh; 
+    background: linear-gradient(135deg, #111111 0%, #1a1412 100%);
+    display: block; 
+}
+.cardgrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    justify-items: center; 
+    justify-content: center; 
+    padding: 80px 40px; 
+    gap: 40px; 
+    box-sizing: border-box;
+}
+.cards {
+    display: block;
+    position: relative;
+    width: 100%; 
+    max-width: 300px; 
+    background-color: #f2f8f9;
+    border-radius: 16px;
+    padding: 1.5em;
+    text-decoration: none;
+    z-index: 0;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #c3e6ec, #a7d1d9);
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box; 
+}
+
+.cards:hover {
+    transform: translateY(-10px) translateX(-15px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.go-corner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    width: 2.5em;
+    height: 2.5em;
+    overflow: hidden;
+    top: 0;
+    right: 0;
+    background: linear-gradient(135deg, #6293c8, #384c6c);
+    border-radius: 0 16px 0 32px; /* Matched the new card curve border wrapper */
+}
+
+.c-img {
+    border-radius: 12px; /* Slightly lowered so internal images mirror outer boundaries gracefully */
+    width: 100%;
+    height: 220px; /* Dialed down slightly to guarantee clean textual margins */
+    object-fit: cover;
+    display: block; /* Eradicates inline baseline spacing bugs hidden underneath graphic items */
+    margin-bottom: 12px;
+}
+
+/*Details*/
+
+.parallex{
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 5vh;
+    background-image: linear-gradient(rgba(7, 6, 6, 0.342),
+     rgba(14, 13, 13, 0.4)),url(assests/page3.webp);
+    background-size: cover;
+    color: white;
+}
+.parallex h2{
+    font-size: 60px;
+}
+.parallex h3{
+    font-size: 30px;
+}
+.parallex p{
+    font-size: 17.5px;
+}
+/*About us */
+.stats{
+    flex-direction: column;
+    gap: 10vh;
+    overflow-x: hidden;
+}
+.boxs{
+    width: 65vw;
+    height: 20vh;
+    background-color: rgb(255, 255, 255);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    font-size: 30px;
+    font-weight: bolder;
+}
